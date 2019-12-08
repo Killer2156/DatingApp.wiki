@@ -27,8 +27,8 @@ Electronauts and Medpace:
 * Code in C# and SQL with team to deliver changes to existing system
 
 *Non-technical Skills:
-    *Communicated with different teams to understand a job order
-    *Became detail-oriented
+* Communicated with different teams to understand a job order
+* Became detail-oriented
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 Project Sought:
 
