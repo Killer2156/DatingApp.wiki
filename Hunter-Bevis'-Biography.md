@@ -1,4 +1,5 @@
-Professional Biography
+Professional Biography:
+
 My name is Hunter Bevis. My major is Computer Science. In the future I want to create the next "big thing" or "Unicorn" app.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
