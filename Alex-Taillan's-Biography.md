@@ -2,14 +2,7 @@ Professional Biography
 My name is Alex Taillan, I am a CS student at UC. I can fluently speak English, French and Spanish. I am currently working on a senior design project with Hunter Bevis.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-Contact Information
-
-Hunter Bevis:
-
-513-500-3612
-
-hunterwbevis@gmail.com
-
+Contact Information:
 
 Alex Taillan:
 
