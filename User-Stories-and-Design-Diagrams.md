@@ -1,0 +1,1 @@
+As a parent, I want to find suitable relationships for my son/daughter, so that they won’t be alone forever. I want to be able to use an app that can help me find people that my son/daughter might be interested in. However, unlike most dating apps, I want to include information such as salary and occupation. 
